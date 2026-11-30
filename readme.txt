@@ -56,7 +56,6 @@ https://www.youtube.com/watch?v=uD6omb4TLdA&t=283s
 * RSS (Can be used only with Snow Monkey)
 * Information
 * Tabs
-* Insert pattern (Beta)
 * Custom field
 * Hero header
 * Flex

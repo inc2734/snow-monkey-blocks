@@ -137,7 +137,6 @@ class Bootstrap {
 		include_once __DIR__ . '/dist/blocks/panels/item/horizontal/index.php';
 		include_once __DIR__ . '/dist/blocks/panels/item/vertical/index.php';
 		include_once __DIR__ . '/dist/blocks/panels/item/block-link/index.php';
-		include_once __DIR__ . '/dist/blocks/pattern-inserter/index.php';
 		include_once __DIR__ . '/dist/blocks/pickup-slider/index.php';
 		include_once __DIR__ . '/dist/blocks/price-menu/index.php';
 		include_once __DIR__ . '/dist/blocks/price-menu/item/index.php';

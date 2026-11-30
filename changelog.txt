@@ -1,5 +1,8 @@
 *** Changelog ***
 
+= 26.0.4 =
+* Removed the Insert pattern (Beta) block.
+
 = 26.0.3 =
 * Updated @inc2734/spider and WordPress packages.
 * Updated the Node.js development environment and test setup.
