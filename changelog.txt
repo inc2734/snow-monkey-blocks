@@ -2,6 +2,7 @@
 
 = 26.0.4 =
 * Removed the Insert pattern (Beta) block.
+* PHP 8.6 compatible.
 
 = 26.0.3 =
 * Updated @inc2734/spider and WordPress packages.
