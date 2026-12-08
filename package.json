@@ -86,7 +86,7 @@
 		"clean:img": "rimraf dist/img",
 		"css": "npm run clean:css && sass --no-source-map src/css:dist/css && postcss dist/css/*.css -r",
 		"js:format": "wp-scripts format src/blocks src/js",
-		"js:build": "wp-scripts build background-parallax.js editor.js fontawesome-all.js --output-path=dist/js --source-path=src/js",
+		"js:build": "wp-scripts build background-parallax.js editor.js editor/pr-panel.js fontawesome-all.js --output-path=dist/js --source-path=src/js",
 		"js": "run-s clean:js js:format js:build",
 		"packages:slick-carousel": "cpy 'node_modules/slick-carousel/slick/**' 'dist/packages/slick'",
 		"packages:spider": "cpy 'node_modules/@inc2734/spider/**' 'dist/packages/spider'",

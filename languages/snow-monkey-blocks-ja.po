@@ -2537,12 +2537,12 @@ msgstr "基本サイズ"
 msgid "Basic size of the flex item."
 msgstr "フレックスアイテムの基本サイズ。"
 
-#: dist/js/editor.js:1
+#: dist/js/pr-panel.js:1
 msgid "[ PR ] Premium WordPress Theme Snow Monkey"
 msgstr "【PR】プレミアム WordPress テーマ Snow Monkey"
 
 #. translators: %1$s: Start a tag, %2$s: End a tag.
-#: dist/js/editor.js:4
+#: dist/js/pr-panel.js:4
 msgid ""
 "Snow Monkey Blocks is optimized for the %1$sSnow Monkey%2$s theme, but it "
 "can also be used with other themes."
@@ -2551,7 +2551,7 @@ msgstr ""
 "テーマでも使用できます。"
 
 #. translators: %1$s: Start a tag, %2$s: End a tag.
-#: dist/js/editor.js:7
+#: dist/js/pr-panel.js:7
 msgid ""
 "When used together with the %1$sSnow Monkey%2$s theme, it can be displayed "
 "with the most beautiful balance, and it is displayed on the edit screen with "

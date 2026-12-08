@@ -19,6 +19,7 @@ class TextDomain {
 
 		add_action( 'init', array( $this, '_init' ), 11 );
 		add_action( 'enqueue_block_assets', array( $this, '_enqueue_block_assets' ), 11 );
+		add_action( 'enqueue_block_editor_assets', array( $this, '_enqueue_block_editor_assets' ), 11 );
 	}
 
 	/**
@@ -56,7 +57,13 @@ class TextDomain {
 				wp_set_script_translations( $handle, 'snow-monkey-blocks', SNOW_MONKEY_BLOCKS_DIR_PATH . '/languages' );
 			}
 		}
+	}
 
+	/**
+	 * Set translations for the editor scripts.
+	 */
+	public function _enqueue_block_editor_assets() {
 		wp_set_script_translations( 'snow-monkey-blocks-editor', 'snow-monkey-blocks', SNOW_MONKEY_BLOCKS_DIR_PATH . '/languages' );
+		wp_set_script_translations( 'snow-monkey-blocks-pr-panel', 'snow-monkey-blocks', SNOW_MONKEY_BLOCKS_DIR_PATH . '/languages' );
 	}
 }

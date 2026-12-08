@@ -200,6 +200,23 @@ class Assets {
 				'in_footer' => false,
 			)
 		);
+
+		$screen = get_current_screen();
+		if ( ! $screen || ! $screen->is_block_editor() || ! in_array( $screen->base, array( 'post', 'site-editor' ), true ) ) {
+			return;
+		}
+
+		$asset = include SNOW_MONKEY_BLOCKS_DIR_PATH . '/dist/js/pr-panel.asset.php';
+		wp_enqueue_script(
+			'snow-monkey-blocks-pr-panel',
+			SNOW_MONKEY_BLOCKS_DIR_URL . '/dist/js/pr-panel.js',
+			$asset['dependencies'],
+			filemtime( SNOW_MONKEY_BLOCKS_DIR_PATH . '/dist/js/pr-panel.js' ),
+			array(
+				'strategy'  => 'defer',
+				'in_footer' => false,
+			)
+		);
 	}
 
 	/**

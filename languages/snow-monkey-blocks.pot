@@ -2754,18 +2754,18 @@ msgstr ""
 msgid "Basic size of the flex item."
 msgstr ""
 
-#: dist/js/editor.js:1
+#: dist/js/pr-panel.js:1
 msgid "[ PR ] Premium WordPress Theme Snow Monkey"
 msgstr ""
 
 #. translators: %1$s: Start a tag, %2$s: End a tag.
-#: dist/js/editor.js:4
+#: dist/js/pr-panel.js:4
 #, js-format
 msgid "Snow Monkey Blocks is optimized for the %1$sSnow Monkey%2$s theme, but it can also be used with other themes."
 msgstr ""
 
 #. translators: %1$s: Start a tag, %2$s: End a tag.
-#: dist/js/editor.js:7
+#: dist/js/pr-panel.js:7
 #, js-format
 msgid "When used together with the %1$sSnow Monkey%2$s theme, it can be displayed with the most beautiful balance, and it is displayed on the edit screen with the same design as the front screen."
 msgstr ""
