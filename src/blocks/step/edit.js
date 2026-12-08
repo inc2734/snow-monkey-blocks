@@ -22,8 +22,6 @@ import { useToolsPanelDropdownMenuProps } from '@smb/helper';
 
 const ALLOWED_BLOCKS = [ 'snow-monkey-blocks/step-item-free' ];
 
-const TEMPLATE = [ [ 'snow-monkey-blocks/step-item-free' ] ];
-
 import metadata from './block.json';
 
 export default function ( { attributes, setAttributes, className, clientId } ) {
@@ -53,7 +51,6 @@ export default function ( { attributes, setAttributes, className, clientId } ) {
 		},
 		{
 			allowedBlocks: ALLOWED_BLOCKS,
-			template: TEMPLATE,
 			templateLock,
 			renderAppender: hasInnerBlocks
 				? undefined

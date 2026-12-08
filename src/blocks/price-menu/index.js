@@ -13,5 +13,6 @@ registerBlockType( metadata.name, {
 		src: icon,
 	},
 	edit,
+	template: [ [ 'snow-monkey-blocks/price-menu-item' ] ],
 	save,
 } );

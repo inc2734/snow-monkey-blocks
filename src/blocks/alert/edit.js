@@ -25,8 +25,6 @@ import { useToolsPanelDropdownMenuProps } from '@smb/helper';
 
 import metadata from './block.json';
 
-const TEMPLATE = [ [ 'core/paragraph' ] ];
-
 export default function ( {
 	attributes,
 	setAttributes,
@@ -87,7 +85,6 @@ export default function ( {
 		},
 		{
 			// allowedBlocks: ALLOWED_BLOCKS,
-			template: TEMPLATE,
 			templateLock,
 		}
 	);

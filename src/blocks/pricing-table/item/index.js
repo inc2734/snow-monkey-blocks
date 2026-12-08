@@ -1,4 +1,5 @@
 import { registerBlockType } from '@wordpress/blocks';
+import { __ } from '@wordpress/i18n';
 import { addFilter } from '@wordpress/hooks';
 
 import metadata from './block.json';
@@ -12,6 +13,12 @@ registerBlockType( metadata.name, {
 		src: icon,
 	},
 	edit,
+	template: [
+		[
+			'core/list-item',
+			{ placeholder: __( 'Write a description…', 'snow-monkey-blocks' ) },
+		],
+	],
 	save,
 	deprecated,
 } );

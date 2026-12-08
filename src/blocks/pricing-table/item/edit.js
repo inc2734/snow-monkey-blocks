@@ -38,12 +38,6 @@ import ResolutionTool from '@smb/component/resolution-tool';
 const ALLOWED_TYPES = [ 'image' ];
 const DEFAULT_MEDIA_SIZE_SLUG = 'full';
 const ALLOWED_BLOCKS = [ 'core/list-item' ];
-const TEMPLATE = [
-	[
-		'core/list-item',
-		{ placeholder: __( 'Write a description…', 'snow-monkey-blocks' ) },
-	],
-];
 
 import metadata from './block.json';
 
@@ -144,7 +138,6 @@ export default function ( {
 		{},
 		{
 			allowedBlocks: ALLOWED_BLOCKS,
-			template: TEMPLATE,
 			templateLock,
 		}
 	);

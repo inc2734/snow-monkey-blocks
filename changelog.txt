@@ -1,6 +1,8 @@
 *** Changelog ***
 
 = 26.0.4 =
+* Requires WordPress 7.2 or higher.
+* Fixed the inner block template deprecation warning in the editor.
 * Removed the Insert pattern (Beta) block.
 * PHP 8.6 compatible.
 

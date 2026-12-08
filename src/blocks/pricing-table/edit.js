@@ -20,10 +20,6 @@ import { __ } from '@wordpress/i18n';
 import { useToolsPanelDropdownMenuProps } from '@smb/helper';
 
 const ALLOWED_BLOCKS = [ 'snow-monkey-blocks/pricing-table-item' ];
-const TEMPLATE = [
-	[ 'snow-monkey-blocks/pricing-table-item' ],
-	[ 'snow-monkey-blocks/pricing-table-item' ],
-];
 
 import metadata from './block.json';
 
@@ -66,7 +62,6 @@ export default function ( { attributes, setAttributes, className, clientId } ) {
 		},
 		{
 			allowedBlocks: ALLOWED_BLOCKS,
-			template: TEMPLATE,
 			templateLock,
 			orientation: 'horizontal',
 			renderAppender: hasInnerBlocks

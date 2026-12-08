@@ -30,8 +30,6 @@ import { useToolsPanelDropdownMenuProps } from '@smb/helper';
 
 import metadata from './block.json';
 
-const TEMPLATE = [ [ 'core/paragraph' ] ];
-
 export default function ( { attributes, setAttributes, className } ) {
 	const {
 		showAvatar,
@@ -98,7 +96,6 @@ export default function ( { attributes, setAttributes, className } ) {
 		},
 		{
 			// allowedBlocks: ALLOWED_BLOCKS,
-			template: TEMPLATE,
 			templateLock,
 		}
 	);

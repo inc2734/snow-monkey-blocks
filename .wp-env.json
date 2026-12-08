@@ -1,5 +1,5 @@
 {
-	"core": "https://wordpress.org/wordpress-7.1-RC3.zip",
+	"core": "https://wordpress.org/wordpress-7.2-RC6.zip",
 	"testsEnvironment": false,
 	"plugins": [ "." ],
 	"config": {

@@ -9,7 +9,6 @@ import {
 import { useSelect } from '@wordpress/data';
 
 const ALLOWED_BLOCKS = [ 'snow-monkey-blocks/rating-box-item' ];
-const TEMPLATE = [ [ 'snow-monkey-blocks/rating-box-item' ] ];
 
 export default function ( { attributes, className, clientId } ) {
 	const { templateLock } = attributes;
@@ -33,7 +32,6 @@ export default function ( { attributes, className, clientId } ) {
 		},
 		{
 			allowedBlocks: ALLOWED_BLOCKS,
-			template: TEMPLATE,
 			templateLock,
 			renderAppender: hasInnerBlocks
 				? undefined

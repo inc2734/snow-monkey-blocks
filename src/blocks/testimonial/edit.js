@@ -21,7 +21,6 @@ import { toNumber, useToolsPanelDropdownMenuProps } from '@smb/helper';
 import ResponsiveTabPanel from '@smb/component/responsive-tab-panel';
 
 const ALLOWED_BLOCKS = [ 'snow-monkey-blocks/testimonial-item' ];
-const TEMPLATE = [ [ 'snow-monkey-blocks/testimonial-item' ] ];
 
 import metadata from './block.json';
 
@@ -50,7 +49,6 @@ export default function ( { attributes, setAttributes, className, clientId } ) {
 		},
 		{
 			allowedBlocks: ALLOWED_BLOCKS,
-			template: TEMPLATE,
 			templateLock,
 			renderAppender: hasInnerBlocks
 				? undefined

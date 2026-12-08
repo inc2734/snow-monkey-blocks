@@ -14,6 +14,7 @@ registerBlockType( metadata.name, {
 		src: icon,
 	},
 	edit,
+	template: [ [ 'snow-monkey-blocks/btn' ] ],
 	save,
 	deprecated,
 	transforms,

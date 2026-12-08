@@ -13,6 +13,7 @@ registerBlockType( metadata.name, {
 		src: icon,
 	},
 	edit,
+	template: [ [ 'snow-monkey-blocks/step-item-free' ] ],
 	save,
 	deprecated,
 } );

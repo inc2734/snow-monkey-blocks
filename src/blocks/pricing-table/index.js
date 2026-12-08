@@ -14,6 +14,10 @@ registerBlockType( metadata.name, {
 		src: icon,
 	},
 	edit,
+	template: [
+		[ 'snow-monkey-blocks/pricing-table-item' ],
+		[ 'snow-monkey-blocks/pricing-table-item' ],
+	],
 	save,
 	deprecated,
 	example,

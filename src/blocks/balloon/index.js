@@ -13,6 +13,7 @@ registerBlockType( metadata.name, {
 		src: icon,
 	},
 	edit,
+	template: [ [ 'core/paragraph' ] ],
 	save,
 	deprecated,
 } );

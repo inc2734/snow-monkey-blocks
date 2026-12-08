@@ -15,6 +15,7 @@ registerBlockType( metadata.name, {
 		src: icon,
 	},
 	edit,
+	template: [ [ 'core/list-item' ] ],
 	save,
 	deprecated,
 } );

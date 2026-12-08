@@ -14,6 +14,7 @@ registerBlockType( metadata.name, {
 		src: icon,
 	},
 	edit,
+	template: [ [ 'snow-monkey-blocks/testimonial-item' ] ],
 	save,
 	deprecated,
 } );

@@ -20,7 +20,6 @@ import { __ } from '@wordpress/i18n';
 import { toNumber, useToolsPanelDropdownMenuProps } from '@smb/helper';
 
 const ALLOWED_BLOCKS = [ 'snow-monkey-blocks/thumbnail-gallery-item' ];
-const TEMPLATE = [ [ 'snow-monkey-blocks/thumbnail-gallery-item' ] ];
 
 import metadata from './block.json';
 
@@ -46,7 +45,6 @@ export default function ( { attributes, setAttributes, className, clientId } ) {
 		},
 		{
 			allowedBlocks: ALLOWED_BLOCKS,
-			template: TEMPLATE,
 			templateLock,
 			renderAppender: hasInnerBlocks
 				? undefined

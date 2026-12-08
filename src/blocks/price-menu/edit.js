@@ -9,7 +9,6 @@ import {
 import { useSelect } from '@wordpress/data';
 
 const ALLOWED_BLOCKS = [ 'snow-monkey-blocks/price-menu-item' ];
-const TEMPLATE = [ [ 'snow-monkey-blocks/price-menu-item' ] ];
 
 export default function ( { attributes, className, clientId } ) {
 	const { templateLock } = attributes;
@@ -29,7 +28,6 @@ export default function ( { attributes, className, clientId } ) {
 
 	const innerBlocksProps = useInnerBlocksProps( blockProps, {
 		allowedBlocks: ALLOWED_BLOCKS,
-		template: TEMPLATE,
 		templateLock,
 		renderAppender: hasInnerBlocks
 			? undefined

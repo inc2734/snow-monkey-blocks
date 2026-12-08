@@ -32,7 +32,7 @@
 		<include-pattern>*\.php$</include-pattern>
 	</rule>
 
-	<config name="minimum_wp_version" value="7.1"/>
+	<config name="minimum_wp_version" value="7.2"/>
 
 	<rule ref="WordPress">
 		<exclude name="WordPress.DB.SlowDBQuery.slow_db_query_tax_query"></exclude>
