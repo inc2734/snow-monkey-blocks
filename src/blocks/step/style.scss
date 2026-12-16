@@ -95,7 +95,7 @@
 				text-decoration: underline;
 			}
 
-			.fa-arrow-circle-right {
+			:is(.fa-arrow-circle-right, .fa-circle-arrow-right) {
 				margin-right: .75rem;
 			}
 		}

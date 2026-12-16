@@ -162,6 +162,7 @@ export default function ( { attributes, setAttributes, className, clientId } ) {
 
 									return (
 										<Button
+											label={ iconData.label }
 											variant={
 												iconVendor ===
 													iconData.vendor &&
@@ -171,9 +172,11 @@ export default function ( { attributes, setAttributes, className, clientId } ) {
 											onClick={ onClickIcon }
 											key={ `icon_${ iconData.key }` }
 										>
-											<i
-												className={ `fa-fw ${ iconData.vendor } fa-${ iconData.value }` }
-												title={ iconData.label }
+											<FontAwesome
+												icon={ [
+													iconData.vendor,
+													iconData.value,
+												] }
 											/>
 										</Button>
 									);

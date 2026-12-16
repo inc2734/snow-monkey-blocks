@@ -1,5 +1,4 @@
 import classnames from 'classnames';
-import { times } from 'lodash';
 
 import {
 	InspectorControls,
@@ -16,10 +15,9 @@ import {
 	__experimentalToolsPanelItem as ToolsPanelItem,
 } from '@wordpress/components';
 
-import { useEffect } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
 
-import FontAwesome from '@smb/component/font-awesome';
+import FontAwesome, { getIconDefinition } from '@smb/component/font-awesome';
 
 import { useToolsPanelDropdownMenuProps } from '@smb/helper';
 
@@ -33,11 +31,7 @@ export default function ( {
 } ) {
 	const { title, modifier, icon, templateLock } = attributes;
 
-	useEffect( () => {
-		if ( 'exclamation-circle' === icon ) {
-			setAttributes( { icon: 'circle-exclamation' } );
-		}
-	}, [] );
+	const iconName = getIconDefinition( icon )?.iconName;
 
 	const iconList = [
 		{
@@ -168,31 +162,20 @@ export default function ( {
 							id="snow-monkey-blocks/alert/icon"
 						>
 							<div className="smb-list-icon-selector">
-								{ times( iconList.length, ( index ) => {
-									const onClickIcon = () =>
-										setAttributes( {
-											icon: iconList[ index ].value,
-										} );
-
-									return (
-										<Button
-											variant={
-												icon ===
-													iconList[ index ].value &&
-												'primary'
-											}
-											onClick={ onClickIcon }
-											key={ index }
-										>
-											<i
-												className={ `fa-solid fa-${ iconList[ index ].value }` }
-												title={
-													iconList[ index ].label
-												}
-											/>
-										</Button>
-									);
-								} ) }
+								{ iconList.map( ( { value, label } ) => (
+									<Button
+										key={ value }
+										label={ label }
+										variant={
+											iconName === value && 'primary'
+										}
+										onClick={ () =>
+											setAttributes( { icon: value } )
+										}
+									>
+										<FontAwesome icon={ value } />
+									</Button>
+								) ) }
 							</div>
 						</BaseControl>
 					</ToolsPanelItem>

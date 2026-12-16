@@ -885,7 +885,7 @@ msgstr "フォルダ - Solid"
 
 #: dist/blocks/directory-structure/item/directory/index.js:1
 msgid "folder-open - Solid"
-msgstr "開いているフォルダ - Slid"
+msgstr "開いているフォルダ - Solid"
 
 #: dist/blocks/directory-structure/item/directory/index.js:1
 msgid "folder-open - Regular"

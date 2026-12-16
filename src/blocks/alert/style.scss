@@ -34,10 +34,6 @@ $alert-color: #fff9e6 !default;
 	color: var(--smb-alert--color);
 	padding: var(--smb-alert--padding);
 
-	.svg-inline--fa {
-		color: var(--smb-alert--icon-color);
-	}
-
 	&--warning {
 		--smb-alert--background-color: var(--smb-alert--warning-background-color);
 		--smb-alert--border-color: var(--smb-alert--warning-border-color);
@@ -68,7 +64,8 @@ $alert-color: #fff9e6 !default;
 		align-items: center;
 		margin-bottom: var(--_margin-1);
 
-		.svg-inline--fa {
+		> :is(i, svg) {
+			color: var(--smb-alert--icon-color);
 			flex: 0 0 auto;
 			position: relative;
 			top: -1px;
