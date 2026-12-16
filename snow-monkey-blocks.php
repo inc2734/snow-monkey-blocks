@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin name: Snow Monkey Blocks
- * Version: 26.0.4
+ * Version: 26.0.5
  * Requires at least: 7.2
  * Description: Gutenberg blocks collection made by MonkeyWrench.
  * Author: inc2734

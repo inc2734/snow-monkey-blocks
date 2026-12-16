@@ -1,5 +1,9 @@
 *** Changelog ***
 
+= 26.0.5 =
+* Updated Font Awesome to 7.3.1 and fixed icon rendering in the block editor when the theme does not load Font Awesome JavaScript.
+* [Alert] Fixed a validation error in legacy blocks using the `circle-exclamation` icon.
+
 = 26.0.4 =
 * Requires WordPress 7.2 or higher.
 * Fixed the inner block template deprecation warning in the editor.
