@@ -12,6 +12,7 @@ import metadata from './block.json';
 
 const blockAttributes = metadata.attributes;
 const blockSupports = metadata.supports;
+const legacyIcons = [ 'exclamation-circle', 'circle-exclamation' ];
 
 export default [
 	{
@@ -55,12 +56,12 @@ export default [
 			);
 		},
 	},
-	{
+	...legacyIcons.map( ( defaultIcon ) => ( {
 		attributes: {
 			...blockAttributes,
 			icon: {
 				type: 'string',
-				default: 'exclamation-circle',
+				default: defaultIcon,
 			},
 			content: {
 				type: 'string',
@@ -111,7 +112,7 @@ export default [
 				</div>
 			);
 		},
-	},
+	} ) ),
 	{
 		attributes: {
 			...blockAttributes,
